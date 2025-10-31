@@ -1,0 +1,46 @@
+# ===== FRONTEND (Vite/React) =====
+frontend/node_modules/
+frontend/.parcel-cache/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.env.development
+
+# ===== BACKEND (FastAPI/Python) =====
+backend/__pycache__/
+backend/.venv/
+backend/env/
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.production
+backend/*.db
+backend/*.sqlite3
+
+# ===== OS / Editor Files =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Logs & Temporary Files =====
+*.log
+*.tmp
+*.cache
+*.bak
+
+# ===== Build / Dependency Files =====
+node_modules/
+.venv/
+dist/
+.env
+.env.local
+.env.production
+__pycache__/
+.cache/
+
+# ===== Misc =====
+*.pyc
+*.pyo
+*.pyd
